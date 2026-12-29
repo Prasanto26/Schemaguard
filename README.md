@@ -41,3 +41,7 @@ curl http://localhost:8080/api/v1/migrations/history
 - Test data does not support foreign keys or strict CHECK constraints.
 - SET NOT NULL and ADD CONSTRAINT without NOT VALID are not flagged.
 - Review suggested SQL before using it.
+
+##Documentation
+
+[Project document](docs/project-document.pdf)
