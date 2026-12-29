@@ -1,6 +1,9 @@
 # SchemaGuard
 
-Checks PostgreSQL migrations for risky locking before they reach production.
+SchemaGuard checks a database migration before it reaches production. The blueprint has
+three stages: read the SQL and flag risky statements (static analysis), run the migration on a
+temporary PostgreSQL and measure locks (simulation), and suggest safer SQL
+(remediation).
 
 ## Architecture
 
